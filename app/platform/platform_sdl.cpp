@@ -54,6 +54,9 @@ bool g_kbdHeld[(int)Button::Count] = {};
 uint32_t g_prevPadBits = 0;
 int g_padHandle = -1;
 int g_userId = -1;
+#ifdef STF_PS4
+bool g_netCtlReady = false;
+#endif
 
 void SDLCALL audioRoute(void* userdata, Uint8* stream, int len) {
   (void)userdata;
@@ -147,7 +150,12 @@ bool init(int width, int height, const char* title, std::string* error) {
   // Loading UserService only makes its exports available.  It must also be
   // initialised before asking for the active user; otherwise scePadOpen gets
   // ORBIS_USER_SERVICE_USER_ID_INVALID and no controller can ever open.
-  if (sceUserServiceInitialize(nullptr) < 0) {
+  OrbisUserServiceInitializeParams userParams{};
+  // Use the platform's normal priority.  A null parameter block is accepted
+  // by some firmwares but can leave the user-service worker unconfigured,
+  // producing late or missing controller reads.
+  userParams.priority = ORBIS_KERNEL_PRIO_FIFO_NORMAL;
+  if (sceUserServiceInitialize(&userParams) < 0) {
     if (error) *error = "sceUserServiceInitialize failed";
     return false;
   }
@@ -160,6 +168,13 @@ bool init(int width, int height, const char* title, std::string* error) {
   if (scePadInit() < 0) {
     if (error) *error = "scePadInit failed";
     return false;
+  }
+  // NetCtl is used by the Network section.  Initialise it once during app
+  // startup rather than reinitialising the PS4 service on every screen visit.
+  if (loadInternal(ORBIS_SYSMODULE_INTERNAL_NETCTL) && sceNetCtlInit() == 0) {
+    g_netCtlReady = true;
+  } else {
+    logWarn("platform: NetCtl unavailable; network details are disabled");
   }
   // AppInstUtil is optional (OrbisWeb detection).  Do not call into its
   // export table when the PRX is unavailable: on some firmware versions that
@@ -487,7 +502,7 @@ SysInfo sysInfo() {
 
 NetInfo netInfo() {
   NetInfo n;
-  if (sceNetCtlInit() < 0) {
+  if (!g_netCtlReady) {
     n.available = false;
     n.connectionType = "Unknown";
     return n;

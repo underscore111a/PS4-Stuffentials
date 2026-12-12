@@ -15,7 +15,7 @@
   "mediaVolume": 0.8999999762,
   "reduceMotion": false,
   "searchEngine": "duckduckgo",
-  "showFps": false,
+  "showFps": true,
   "startSection": "home",
   "updateCheckOnStart": true,
   "version": 1

@@ -577,7 +577,9 @@ void App::switchSection(Section s) {
   focusOrder_[1] = 0;
   if (section_ == Section::Media) rescanMedia();
   if (section_ == Section::System) refreshDisks();
-  if (section_ == Section::Network) refreshNetwork();
+  // Network state is cached and refreshed on its normal timer or explicitly
+  // from the screen.  Keeping section changes side-effect-free prevents a
+  // slow or unavailable network service from destabilising navigation.
 }
 
 void App::cycleSection(int dir) {
