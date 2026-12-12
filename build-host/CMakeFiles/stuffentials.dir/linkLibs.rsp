@@ -1,0 +1,1 @@
+  -L"C:/Users/Syed Ibad/AppData/Local/Temp/opencode/dl/sdl2/SDL2-2.30.9/x86_64-w64-mingw32/lib"  -lSDL2 -lwinhttp -liphlpapi -lws2_32 -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 

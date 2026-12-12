@@ -1,0 +1,140 @@
+[
+{
+  "directory": "C:/Users/Syed Ibad/Documents/Stuffsentials/build-host",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles\\stuffentials.dir\\includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wno-unused-parameter -o CMakeFiles\\stuffentials.dir\\app\\main.cpp.obj -c \"C:\\Users\\Syed Ibad\\Documents\\Stuffsentials\\app\\main.cpp\"",
+  "file": "C:/Users/Syed Ibad/Documents/Stuffsentials/app/main.cpp",
+  "output": "CMakeFiles/stuffentials.dir/app/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Syed Ibad/Documents/Stuffsentials/build-host",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles\\stuffentials.dir\\includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wno-unused-parameter -o CMakeFiles\\stuffentials.dir\\app\\app.cpp.obj -c \"C:\\Users\\Syed Ibad\\Documents\\Stuffsentials\\app\\app.cpp\"",
+  "file": "C:/Users/Syed Ibad/Documents/Stuffsentials/app/app.cpp",
+  "output": "CMakeFiles/stuffentials.dir/app/app.cpp.obj"
+},
+{
+  "directory": "C:/Users/Syed Ibad/Documents/Stuffsentials/build-host",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles\\stuffentials.dir\\includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wno-unused-parameter -o CMakeFiles\\stuffentials.dir\\app\\app_screens.cpp.obj -c \"C:\\Users\\Syed Ibad\\Documents\\Stuffsentials\\app\\app_screens.cpp\"",
+  "file": "C:/Users/Syed Ibad/Documents/Stuffsentials/app/app_screens.cpp",
+  "output": "CMakeFiles/stuffentials.dir/app/app_screens.cpp.obj"
+},
+{
+  "directory": "C:/Users/Syed Ibad/Documents/Stuffsentials/build-host",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles\\stuffentials.dir\\includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wno-unused-parameter -o CMakeFiles\\stuffentials.dir\\app\\core\\util.cpp.obj -c \"C:\\Users\\Syed Ibad\\Documents\\Stuffsentials\\app\\core\\util.cpp\"",
+  "file": "C:/Users/Syed Ibad/Documents/Stuffsentials/app/core/util.cpp",
+  "output": "CMakeFiles/stuffentials.dir/app/core/util.cpp.obj"
+},
+{
+  "directory": "C:/Users/Syed Ibad/Documents/Stuffsentials/build-host",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles\\stuffentials.dir\\includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wno-unused-parameter -o CMakeFiles\\stuffentials.dir\\app\\core\\json.cpp.obj -c \"C:\\Users\\Syed Ibad\\Documents\\Stuffsentials\\app\\core\\json.cpp\"",
+  "file": "C:/Users/Syed Ibad/Documents/Stuffsentials/app/core/json.cpp",
+  "output": "CMakeFiles/stuffentials.dir/app/core/json.cpp.obj"
+},
+{
+  "directory": "C:/Users/Syed Ibad/Documents/Stuffsentials/build-host",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles\\stuffentials.dir\\includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wno-unused-parameter -o CMakeFiles\\stuffentials.dir\\app\\core\\sha256.cpp.obj -c \"C:\\Users\\Syed Ibad\\Documents\\Stuffsentials\\app\\core\\sha256.cpp\"",
+  "file": "C:/Users/Syed Ibad/Documents/Stuffsentials/app/core/sha256.cpp",
+  "output": "CMakeFiles/stuffentials.dir/app/core/sha256.cpp.obj"
+},
+{
+  "directory": "C:/Users/Syed Ibad/Documents/Stuffsentials/build-host",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles\\stuffentials.dir\\includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wno-unused-parameter -o CMakeFiles\\stuffentials.dir\\app\\core\\version.cpp.obj -c \"C:\\Users\\Syed Ibad\\Documents\\Stuffsentials\\app\\core\\version.cpp\"",
+  "file": "C:/Users/Syed Ibad/Documents/Stuffsentials/app/core/version.cpp",
+  "output": "CMakeFiles/stuffentials.dir/app/core/version.cpp.obj"
+},
+{
+  "directory": "C:/Users/Syed Ibad/Documents/Stuffsentials/build-host",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles\\stuffentials.dir\\includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wno-unused-parameter -o CMakeFiles\\stuffentials.dir\\app\\core\\log.cpp.obj -c \"C:\\Users\\Syed Ibad\\Documents\\Stuffsentials\\app\\core\\log.cpp\"",
+  "file": "C:/Users/Syed Ibad/Documents/Stuffsentials/app/core/log.cpp",
+  "output": "CMakeFiles/stuffentials.dir/app/core/log.cpp.obj"
+},
+{
+  "directory": "C:/Users/Syed Ibad/Documents/Stuffsentials/build-host",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles\\stuffentials.dir\\includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wno-unused-parameter -o CMakeFiles\\stuffentials.dir\\app\\core\\settings.cpp.obj -c \"C:\\Users\\Syed Ibad\\Documents\\Stuffsentials\\app\\core\\settings.cpp\"",
+  "file": "C:/Users/Syed Ibad/Documents/Stuffsentials/app/core/settings.cpp",
+  "output": "CMakeFiles/stuffentials.dir/app/core/settings.cpp.obj"
+},
+{
+  "directory": "C:/Users/Syed Ibad/Documents/Stuffsentials/build-host",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles\\stuffentials.dir\\includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wno-unused-parameter -o CMakeFiles\\stuffentials.dir\\app\\core\\http.cpp.obj -c \"C:\\Users\\Syed Ibad\\Documents\\Stuffsentials\\app\\core\\http.cpp\"",
+  "file": "C:/Users/Syed Ibad/Documents/Stuffsentials/app/core/http.cpp",
+  "output": "CMakeFiles/stuffentials.dir/app/core/http.cpp.obj"
+},
+{
+  "directory": "C:/Users/Syed Ibad/Documents/Stuffsentials/build-host",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles\\stuffentials.dir\\includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wno-unused-parameter -o CMakeFiles\\stuffentials.dir\\app\\gfx\\canvas.cpp.obj -c \"C:\\Users\\Syed Ibad\\Documents\\Stuffsentials\\app\\gfx\\canvas.cpp\"",
+  "file": "C:/Users/Syed Ibad/Documents/Stuffsentials/app/gfx/canvas.cpp",
+  "output": "CMakeFiles/stuffentials.dir/app/gfx/canvas.cpp.obj"
+},
+{
+  "directory": "C:/Users/Syed Ibad/Documents/Stuffsentials/build-host",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles\\stuffentials.dir\\includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wno-unused-parameter -o CMakeFiles\\stuffentials.dir\\app\\gfx\\font.cpp.obj -c \"C:\\Users\\Syed Ibad\\Documents\\Stuffsentials\\app\\gfx\\font.cpp\"",
+  "file": "C:/Users/Syed Ibad/Documents/Stuffsentials/app/gfx/font.cpp",
+  "output": "CMakeFiles/stuffentials.dir/app/gfx/font.cpp.obj"
+},
+{
+  "directory": "C:/Users/Syed Ibad/Documents/Stuffsentials/build-host",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles\\stuffentials.dir\\includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wno-unused-parameter -o CMakeFiles\\stuffentials.dir\\app\\gfx\\icons.cpp.obj -c \"C:\\Users\\Syed Ibad\\Documents\\Stuffsentials\\app\\gfx\\icons.cpp\"",
+  "file": "C:/Users/Syed Ibad/Documents/Stuffsentials/app/gfx/icons.cpp",
+  "output": "CMakeFiles/stuffentials.dir/app/gfx/icons.cpp.obj"
+},
+{
+  "directory": "C:/Users/Syed Ibad/Documents/Stuffsentials/build-host",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles\\stuffentials.dir\\includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wno-unused-parameter -o CMakeFiles\\stuffentials.dir\\app\\gfx\\image.cpp.obj -c \"C:\\Users\\Syed Ibad\\Documents\\Stuffsentials\\app\\gfx\\image.cpp\"",
+  "file": "C:/Users/Syed Ibad/Documents/Stuffsentials/app/gfx/image.cpp",
+  "output": "CMakeFiles/stuffentials.dir/app/gfx/image.cpp.obj"
+},
+{
+  "directory": "C:/Users/Syed Ibad/Documents/Stuffsentials/build-host",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles\\stuffentials.dir\\includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wno-unused-parameter -o CMakeFiles\\stuffentials.dir\\app\\ui\\ui.cpp.obj -c \"C:\\Users\\Syed Ibad\\Documents\\Stuffsentials\\app\\ui\\ui.cpp\"",
+  "file": "C:/Users/Syed Ibad/Documents/Stuffsentials/app/ui/ui.cpp",
+  "output": "CMakeFiles/stuffentials.dir/app/ui/ui.cpp.obj"
+},
+{
+  "directory": "C:/Users/Syed Ibad/Documents/Stuffsentials/build-host",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles\\stuffentials.dir\\includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wno-unused-parameter -o CMakeFiles\\stuffentials.dir\\app\\ui\\keyboard.cpp.obj -c \"C:\\Users\\Syed Ibad\\Documents\\Stuffsentials\\app\\ui\\keyboard.cpp\"",
+  "file": "C:/Users/Syed Ibad/Documents/Stuffsentials/app/ui/keyboard.cpp",
+  "output": "CMakeFiles/stuffentials.dir/app/ui/keyboard.cpp.obj"
+},
+{
+  "directory": "C:/Users/Syed Ibad/Documents/Stuffsentials/build-host",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles\\stuffentials.dir\\includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wno-unused-parameter -o CMakeFiles\\stuffentials.dir\\app\\modules\\media.cpp.obj -c \"C:\\Users\\Syed Ibad\\Documents\\Stuffsentials\\app\\modules\\media.cpp\"",
+  "file": "C:/Users/Syed Ibad/Documents/Stuffsentials/app/modules/media.cpp",
+  "output": "CMakeFiles/stuffentials.dir/app/modules/media.cpp.obj"
+},
+{
+  "directory": "C:/Users/Syed Ibad/Documents/Stuffsentials/build-host",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles\\stuffentials.dir\\includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wno-unused-parameter -o CMakeFiles\\stuffentials.dir\\app\\modules\\browser.cpp.obj -c \"C:\\Users\\Syed Ibad\\Documents\\Stuffsentials\\app\\modules\\browser.cpp\"",
+  "file": "C:/Users/Syed Ibad/Documents/Stuffsentials/app/modules/browser.cpp",
+  "output": "CMakeFiles/stuffentials.dir/app/modules/browser.cpp.obj"
+},
+{
+  "directory": "C:/Users/Syed Ibad/Documents/Stuffsentials/build-host",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles\\stuffentials.dir\\includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wno-unused-parameter -o CMakeFiles\\stuffentials.dir\\app\\modules\\files.cpp.obj -c \"C:\\Users\\Syed Ibad\\Documents\\Stuffsentials\\app\\modules\\files.cpp\"",
+  "file": "C:/Users/Syed Ibad/Documents/Stuffsentials/app/modules/files.cpp",
+  "output": "CMakeFiles/stuffentials.dir/app/modules/files.cpp.obj"
+},
+{
+  "directory": "C:/Users/Syed Ibad/Documents/Stuffsentials/build-host",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles\\stuffentials.dir\\includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wno-unused-parameter -o CMakeFiles\\stuffentials.dir\\app\\modules\\downloads.cpp.obj -c \"C:\\Users\\Syed Ibad\\Documents\\Stuffsentials\\app\\modules\\downloads.cpp\"",
+  "file": "C:/Users/Syed Ibad/Documents/Stuffsentials/app/modules/downloads.cpp",
+  "output": "CMakeFiles/stuffentials.dir/app/modules/downloads.cpp.obj"
+},
+{
+  "directory": "C:/Users/Syed Ibad/Documents/Stuffsentials/build-host",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles\\stuffentials.dir\\includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wno-unused-parameter -o CMakeFiles\\stuffentials.dir\\app\\modules\\updates.cpp.obj -c \"C:\\Users\\Syed Ibad\\Documents\\Stuffsentials\\app\\modules\\updates.cpp\"",
+  "file": "C:/Users/Syed Ibad/Documents/Stuffsentials/app/modules/updates.cpp",
+  "output": "CMakeFiles/stuffentials.dir/app/modules/updates.cpp.obj"
+},
+{
+  "directory": "C:/Users/Syed Ibad/Documents/Stuffsentials/build-host",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles\\stuffentials.dir\\includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wno-unused-parameter -o CMakeFiles\\stuffentials.dir\\app\\platform\\platform_sdl.cpp.obj -c \"C:\\Users\\Syed Ibad\\Documents\\Stuffsentials\\app\\platform\\platform_sdl.cpp\"",
+  "file": "C:/Users/Syed Ibad/Documents/Stuffsentials/app/platform/platform_sdl.cpp",
+  "output": "CMakeFiles/stuffentials.dir/app/platform/platform_sdl.cpp.obj"
+},
+{
+  "directory": "C:/Users/Syed Ibad/Documents/Stuffsentials/build-host",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles\\stuffentials.dir\\includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -Wno-unused-parameter -o CMakeFiles\\stuffentials.dir\\app\\platform\\platform_http_winhttp.cpp.obj -c \"C:\\Users\\Syed Ibad\\Documents\\Stuffsentials\\app\\platform\\platform_http_winhttp.cpp\"",
+  "file": "C:/Users/Syed Ibad/Documents/Stuffsentials/app/platform/platform_http_winhttp.cpp",
+  "output": "CMakeFiles/stuffentials.dir/app/platform/platform_http_winhttp.cpp.obj"
+}
+]

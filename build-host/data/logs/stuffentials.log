@@ -1,0 +1,22 @@
+2026-12-11 23:27:24 [INFO] app: starting PS4 Stuffentials 1.0.0 (Dec 11 2026)
+2026-12-11 23:27:24 [WARN] fonts: no fonts found in C:\Users\Syed Ibad\Documents\Stuffsentials\build-host/assets
+2026-12-11 23:27:24 [INFO] app: ready (PS4 Stuffentials 1.0.0)
+2026-12-11 23:27:26 [WARN] updates: could not reach GitHub
+2026-12-11 23:32:54 [INFO] app: starting PS4 Stuffentials 1.0.0 (Dec 11 2026)
+2026-12-11 23:32:54 [INFO] app: ready (PS4 Stuffentials 1.0.0)
+2026-12-11 23:32:56 [WARN] updates: could not reach GitHub
+2026-12-11 23:39:25 [INFO] app: starting PS4 Stuffentials 1.0.0 (Dec 11 2026)
+2026-12-11 23:39:25 [INFO] app: ready (PS4 Stuffentials 1.0.0)
+2026-12-11 23:39:27 [WARN] updates: could not reach GitHub
+2026-12-11 23:39:34 [INFO] app: shutting down
+2026-12-12 00:26:31 [INFO] app: starting PS4 Stuffentials 1.0.0 (Dec 11 2026)
+2026-12-12 00:26:31 [INFO] media: background music C:\Users\Syed Ibad\Documents\Stuffsentials\build-host/assets/music/chilllofir-loop.ogg (97.2s)
+2026-12-12 00:26:31 [INFO] app: ready (PS4 Stuffentials 1.0.0)
+2026-12-12 00:26:34 [WARN] updates: No published releases on GitHub yet (HTTP 404)
+2026-12-12 00:26:44 [INFO] app: shutting down
+2026-12-12 00:40:27 [INFO] app: starting PS4 Stuffentials 1.0.0 (Dec 11 2026)
+2026-12-12 00:40:27 [INFO] media: background music C:\Users\Syed Ibad\Documents\Stuffsentials\build-host/assets/music/chilllofir-loop.ogg (97.2s)
+2026-12-12 00:40:27 [INFO] app: ready (PS4 Stuffentials 1.0.0)
+2026-12-12 00:40:29 [WARN] http: GET https://api.github.com/repos/underscore111a/PS4-Stuffentials/releases/latest failed: WinHttpSendRequest failed (12007)
+2026-12-12 00:40:29 [WARN] updates: WinHttpSendRequest failed (12007)
+2026-12-12 00:40:39 [INFO] app: shutting down

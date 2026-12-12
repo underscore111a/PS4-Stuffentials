@@ -1,0 +1,22 @@
+{
+  "bgmEnabled": true,
+  "bgmVolume": 0.4499999881,
+  "blockRemoteImages": false,
+  "bookmarks": [],
+  "browserHome": "stuffentials://start",
+  "clock24h": true,
+  "connectTimeoutSec": 15,
+  "downloadDir": "C:\\Users\\Syed Ibad\\Documents\\Stuffsentials\\build-host/data/Downloads",
+  "duckWhilePlaying": true,
+  "lastMediaPath": "",
+  "mediaDir": "C:\\Users\\Syed Ibad\\Documents\\Stuffsentials\\build-host/data/Media",
+  "mediaRepeat": 0,
+  "mediaShuffle": false,
+  "mediaVolume": 0.8999999762,
+  "reduceMotion": false,
+  "searchEngine": "duckduckgo",
+  "showFps": false,
+  "startSection": "home",
+  "updateCheckOnStart": true,
+  "version": 1
+}

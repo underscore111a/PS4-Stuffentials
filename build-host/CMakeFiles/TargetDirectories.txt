@@ -1,0 +1,3 @@
+C:/Users/Syed Ibad/Documents/Stuffsentials/build-host/CMakeFiles/stuffentials.dir
+C:/Users/Syed Ibad/Documents/Stuffsentials/build-host/CMakeFiles/edit_cache.dir
+C:/Users/Syed Ibad/Documents/Stuffsentials/build-host/CMakeFiles/rebuild_cache.dir
